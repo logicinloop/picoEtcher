@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-darkBg text-white font-poppins overflow-x-hidden;
+}
+
+/* Sharp Animated Gradient for picoEtcher */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background: linear-gradient(
+    90deg, 
+    #b072ff 0%, 
+    #9b00ff 15%, 
+    #7a00e6 20%, 
+    #ff00ff 45%, 
+    #b072ff 60%
+  );
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 4s ease infinite;
+}
